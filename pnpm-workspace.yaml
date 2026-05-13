@@ -1,0 +1,6 @@
+minimumReleaseAge: 1440
+minimumReleaseAgeStrict: true
+resolutionMode: time-based
+
+allowBuilds:
+  esbuild: false

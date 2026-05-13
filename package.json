@@ -1,0 +1,10 @@
+{
+  "name": "pnpm-time-minimal-age-repro",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.0.9",
+  "dependencies": {
+    "@typescript/native-preview": "7.0.0-dev.20260406.1",
+    "esbuild": "^0.27.3"
+  }
+}
